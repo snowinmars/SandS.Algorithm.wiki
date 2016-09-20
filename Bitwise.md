@@ -1,7 +1,7 @@
 # Bitwise
 
 ## GetNextBit
-This operation is for parsing uint to bool array like this:
+Parse uint to bool array:
 
 ```csharp
 [Theory]
