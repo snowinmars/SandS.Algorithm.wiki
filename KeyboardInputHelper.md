@@ -1,6 +1,6 @@
 # KeyboardInputHelper
 
-``KeyboardInputHelper`` is a readable wrapper under ``KeyboardState`` and ``MouseState``. To works with this, you have to put protected ``KeyboardInputHelper`` into abstract parent and in every child ``Update()`` call ``base.Update()``.
+``KeyboardInputHelper`` is a readable wrapper under ``KeyboardState`` and ``MouseState``. To work with this, you have to put protected ``KeyboardInputHelper`` into abstract parent and in every child's ``Update()`` call ``base.Update()``.
 
 ## Methods
 
