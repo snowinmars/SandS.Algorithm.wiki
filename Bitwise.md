@@ -179,7 +179,7 @@ public void NextPowerOfTwoMustWorkCorrectly(ulong num, ulong result)
 By the strict definition of negative number in binary system, method has return numbers like this:
 ``-111 1000 = 1111 1111 1111 1111 1111 1111 1000 1000``, due to ``111 1000 + 1111 1111 1111 1111 1111 1111 1000 1000 = 0`` (overflow).
 
-This method cut left unnecessary part of number. For me now it is convenient now. I.e. ``-111 1000 = 000 1000``
+This method cuts left part of number. For me now it is convenient now. I.e. ``-111 1000 = 000 1000``
 
 ```csharp
 [Theory]
