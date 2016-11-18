@@ -19,8 +19,6 @@ public void GetNextBitMustWorkCorrectly(uint num, bool[] bits)
 
 ## BitArraySum
 
-<img src="http://www.hostpic.org/images/1609201803400105.png"/>
-
 This method cut overflow.
 
 ```csharp
@@ -41,8 +39,6 @@ public void BitArraySumMustWorkCorrectly(bool[] lhs, bool[] rhs, bool[] result)
 
 ## BitArrayMultiple
 
-<img src="http://www.hostpic.org/images/1609201803400105.png"/>
-
 This method does not ignore overflow.
 
 ```csharp
@@ -62,8 +58,6 @@ public void BitArrayMultipleMustWorkCorrectly(bool[] lhs, bool[] rhs, bool[] res
 ```
 
 ## BitArraySubtract
-
-<img src="http://www.hostpic.org/images/1609201803400105.png"/>
 
 Now this method is almost not working: it throws exception when array length are not same.
 
